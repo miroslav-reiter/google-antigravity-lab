@@ -26,15 +26,80 @@ agy
 
 `agy --version` overuje, či terminál nájde nainštalovaný klient. `agy` otvorí interaktívne rozhranie v aktuálnom priečinku. Ak terminál príkaz nenájde, najprv otvorte nový terminál a skontrolujte umiestnenie nainštalovaného klienta podľa návodu pre svoj systém.
 
-## 🧭 Orientácia v rozhraní
+## 🧭 Používateľské rozhranie Google Antigravity
 
-| Miesto | Čo skontrolovať pred prvým zadaním |
+### Antigravity App
+
+![Antigravity App: konverzácia, vstup na zadanie a panel Overview vpravo](https://antigravity.google/assets/image/docs/side-panel/overview-panel.png)
+
+1. **Bočný panel vľavo:** Slúži na výber projektu a prepínanie medzi konverzáciami. Pred prvým zadaním skontrolujte, či je otvorený správny projekt a iba zamýšľaný cvičný priečinok
+2. **Konverzácia uprostred:** Tu vidíte zadania, odpovede a priebeh práce. Do vstupného poľa napíšete úlohu, vyberiete model a skontrolujete režim oprávnení
+3. **Overview:** Vpravo zobrazuje výstupy aktuálnej konverzácie. Cez `Files` otvoríte súbor a cez `Review` skontrolujete zmeny v repozitári Git. `Artifacts` obsahuje napríklad plán alebo prehľad vykonaných krokov
+4. **Side panel:** Otvára súbor, artefakt alebo porovnanie zmien na samostatnej karte vedľa konverzácie. Pri rozložení `Knowledge Work` sa panel `Overview` môže zobraziť až po vytvorení prvého výstupu a neobsahuje položky `Review` ani `Terminal`
+
+[Zdroj snímky a popisu App: Side panel and Overview panel](https://antigravity.google/docs/side-panel/)
+
+### Antigravity CLI
+
+![Antigravity CLI: odpoveď agenta hore, vstup dole a stavový riadok s údajom o kvóte](https://antigravity.google/assets/image/docs/cli/usage-indicators-statusline.png)
+
+1. **Aktuálny priečinok:** Interaktívne rozhranie `agy` sa otvorí v priečinku, z ktorého ste ho spustili. Pred zadaním si overte, že agent nemá prístup k širšiemu projektu, než potrebuje
+2. **Výstup a priebeh:** Nad vstupom vidíte odpoveď aj kroky agenta. Pred schválením akcie skontrolujte presný príkaz alebo cestu k súboru
+3. **Vstupné pole:** Sem píšete zadania aj príkazy rozhrania, napríklad `/diff` na zobrazenie zmien alebo `/usage` na prehľad využitia
+4. **Stavový riadok:** Pod vstupom vidíte informácie o relácii, napríklad režim a model. Snímka ukazuje aj voliteľné údaje o využití kontextu a kvóty
+
+[Zdroj snímky: nastavenia Antigravity CLI](https://antigravity.google/docs/settings/?app=cli)
+
+### Samostatné Antigravity IDE
+
+![Antigravity IDE: pracovná plocha editora a panel agenta napravo](https://antigravity.google/assets/image/docs/editor-open-agent-manager.png)
+
+1. **Navigácia vľavo:** Po otvorení priečinka si v strome súborov vyberiete, s čím chcete pracovať
+2. **Editor uprostred:** Otvoríte zdrojový súbor, označíte relevantné riadky a porovnáte navrhovanú zmenu s pôvodnou verziou
+3. **Agent side panel vpravo:** Zadávate úlohy a sledujete odpovede agenta bez prepínania do inej aplikácie. Panel možno zobraziť alebo skryť cez `Toggle Agent` v hornej lište
+
+[Zdroj snímky a popisu IDE: prvé spustenie](https://antigravity.google/docs/getting-started/?tab=ide)
+
+## ⌨️ Klávesové skratky
+
+### Antigravity App
+
+| Funkcia | Microsoft Windows a Linux | macOS |
+| --- | --- | --- |
+| Vyhľadanie konverzácie | `Ctrl + K` | `Cmd + K` |
+| Vyhľadanie súboru v projekte | `Ctrl + P` | `Cmd + P` |
+| Otvorenie palety príkazov | `Ctrl + Shift + P` | `Cmd + Shift + P` |
+| Vyhľadanie textu v konverzácii alebo otvorenom súbore | `Ctrl + F` | `Cmd + F` |
+| Presun kurzora do vstupného poľa | `Ctrl + L` | `Cmd + L` |
+| Nová konverzácia | `Ctrl + N` | `Cmd + N` |
+| Predchádzajúca alebo nasledujúca konverzácia | `Alt + ↑` / `Alt + ↓` | `Option + ↑` / `Option + ↓` |
+| Zobrazenie alebo skrytie panela Overview | `Ctrl + Alt + O` | `Cmd + Option + O` |
+| Zobrazenie alebo skrytie bočného panela | `Ctrl + Shift + B` | `Cmd + Shift + B` |
+
+### Antigravity CLI
+
+| Funkcia v interaktívnom termináli | Skratka |
 | --- | --- |
-| **App: priečinok projektu** | Či agent pracuje v správnom priečinku a nevidí viac podkladov, než potrebuje |
-| **App: zadanie a výsledok** | Či zadanie pomenúva povolené súbory, čo sa nemá meniť a podľa čoho výstup skontrolujete |
-| **CLI: aktuálny priečinok a relácia** | Kde sa relácia spustila, či dôverujete cvičnému priečinku a čo sa chystáte schváliť |
-| **IDE: editor a zmeny** | Ktorý súbor je otvorený a ktorý by sa podľa rozdielu skutočne upravil |
-| **Všetky rozhrania: účet a oprávnenia** | Či je zvolený správny účet a či lokálna úloha nepotrebuje žiadne externé služby |
+| Odoslanie zadania | `Enter` |
+| Prepnutie režimu vykonávania zo vstupného poľa | `Shift + Tab` |
+| Otvorenie kontroly artefaktov, napríklad plánu | `Ctrl + R` |
+| Zobrazenie detailov zmien súborov alebo vykonania nástroja | `Tab` |
+| Prerušenie aktuálneho generovania | `Ctrl + C` |
+| Rozbalenie alebo zbalenie detailu aktívneho nástroja | `Ctrl + O` |
+| Zatvorenie porovnania zmien alebo prekryvného okna | `Esc` |
+| Ukončenie relácie CLI | `Ctrl + D` |
+
+### Samostatné Antigravity IDE
+
+| Funkcia | Microsoft Windows a Linux | macOS |
+| --- | --- | --- |
+| Presun do panela agenta | `Ctrl + L` | `Cmd + L` |
+| Nová konverzácia s agentom | `Ctrl + Shift + L` | `Cmd + Shift + L` |
+
+**Praktický rozdiel:** V App skratka `Ctrl + L` alebo `Cmd + L` presunie kurzor do poľa na správu. V samostatnom IDE presunie kurzor do panela agenta a pri použití z editora môže do zadania pridať označené riadky alebo aktuálny riadok. Rozšírenia pre iné editory tu nie sú zahrnuté.
+
+1. [Oficiálny prehľad skratiek pre App, CLI a IDE](https://antigravity.google/docs/getting-started/#shortcuts-and-commands)
+2. [Skratky pre Overview a Side panel](https://antigravity.google/docs/side-panel/#keyboard-shortcuts)
 
 ## 🔀 Pracovný postup
 
