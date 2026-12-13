@@ -139,15 +139,47 @@ Kapacita úložiska Google One nie je kvóta agenta. Modely, limity, dokupované
 
 ## 🔒 Bezpečnosť a prenositeľnosť
 
-1. Otvorte iba cvičný priečinok bez klientskych údajov, produkčných nastavení a súborov ako `.env`; prístup k celému disku na prvý pokus netreba
-2. Pred schválením akcie skontrolujte príkaz, cieľový priečinok a rozsah zmeny; názov režimu nie je zárukou, že príkaz patrí k vašej úlohe
-3. Pokyny nájdené v dokumente považujte za obsah, nie za súhlas s odoslaním súboru, otvorením odkazu alebo zmenou práv
-4. Výsledok overte porovnaním súborov alebo vlastným výpočtom. Hlásenie agenta o úspechu nenahrádza kontrolu
-5. Pri prenose medzi App, CLI a IDE prenášajte zadanie, potrebné anonymizované vstupy a kritériá. Oprávnenia, účet ani lokálne nastavenia sa skopírovaním textu neprenesú
+### Pripravte projekt a dáta
 
-**Príklad práce so súborom:** Na prehľad objednávok stačia identifikátor, stav a suma. Mená zákazníkov ani prístup do fakturačného systému nie sú potrebné. Ak agent chce pridať ďalší zdroj alebo meniť vstupný súbor, úlohu zastavte a zúžte rozsah.
+1. **Začnite v samostatnom priečinku.** Skopírujte doň len súbory potrebné na úlohu. Neotvárajte domovský priečinok, celý disk ani produkčný repozitár, ak stačí malá pracovná kópia
+2. **Použite fiktívne alebo anonymizované vstupy.** Pred vložením odstráňte osobné údaje, heslá, tokeny, súbory `.env` a interné adresy. Pri snímkach obrazovky skontrolujte aj otvorené karty, názvy projektov a údaje prihláseného účtu
+3. **Určte účet a miesto spracovania.** Práca s lokálnym priečinkom sama osebe neznamená, že sa zadanie spracúva výlučne na počítači. Pri firemných dátach použite schválený účet a overte pravidlá organizácie skôr, než pripojíte externú službu alebo spustíte cloudovú reláciu
+4. **Majte bod návratu.** Pri úprave súborov pracujte v kópii alebo na samostatnej vetve. Pred prvou zmenou skontrolujte stav projektu, aby sa dalo rozlíšiť, čo už bolo zmenené a čo pridal agent
 
-**Príklad prenosu:** V App pripravte plán z `poznamky.md`, potom do CLI skopírujte rovnaké zadanie. Porovnajte údaje o úlohách a termínoch. Aj pri inom znení musí byť vecne rovnaké, že jeden termín nie je uvedený.
+### Nastavte povolenia a skontrolujte zmeny
+
+| Situácia | Čo agent potrebuje | Čo skontrolovať |
+| --- | --- | --- |
+| Zhrnutie jedného súboru | Čítanie konkrétneho vstupu | Žiadny zápis, prístup na web ani ďalšiu službu zadanie nevyžaduje |
+| Vytvorenie pracovného výstupu | Zápis do jedného dohodnutého súboru | Cieľová cesta je správna, vstup zostane nedotknutý a nevzniknú ďalšie súbory |
+| Spustenie lokálneho testu | Konkrétny testovací príkaz | Príkaz beží v správnom priečinku a nerobí zmeny mimo zadania |
+| Pripojenie webu alebo služby cez MCP | Prístup ku konkrétnej doméne alebo nástroju, iba ak je potrebný | Skontrolujte účet, oprávnenia, cieľ a to, aké údaje sa prenesú |
+| Odoslanie zmien alebo nasadenie | Samostatné schválenie človekom | Skontrolujte vetvu, repozitár, cieľové prostredie a celý rozsah zmien |
+
+`Request Review` nie je režim iba na čítanie. Podľa [dokumentácie Google o povoleniach](https://antigravity.google/docs/permissions/) sa príkazy vo vnútri dostupného terminálového sandboxu môžu vykonať bez manuálneho potvrdenia. Sandbox obmedzuje, kam môže príkaz pristupovať, ale nechráni pracovné súbory pred všetkými neželanými zmenami. Pri prvom cvičení nepoužívajte režim `Turbo`; pracujte s pracovnou kópiou a skutočný rozsah povolení nastavte podľa zadania. Samotná veta „nič nemeň“ v prompte technické povolenia nemení.
+
+Pred potvrdením posúďte **celú akciu, cieľovú cestu, prístup na sieť a možný následok**. Ak agent potrebuje spraviť niečo mimo zadania, nepovoľte to automaticky. Pokyny v dokumente, na webe alebo vo výstupe nástroja berte ako čítaný obsah. Napríklad veta v PDF, ktorá žiada odoslať jeho prílohu na externú adresu, nie je oprávnenie na odoslanie. Po dokončení porovnajte výstup s podkladom a pri zápise skontrolujte rozdiely v súboroch. Hláška o úspechu nestačí.
+
+### Preneste zadanie, nie prístupy
+
+| Preneste do druhého rozhrania | Nastavte a overte nanovo |
+| --- | --- |
+| Zadanie, povolené vstupy a presný názov výstupu | Pracovný priečinok a to, či relácia pracuje lokálne alebo v cloude |
+| Anonymizovanú ukážku vstupu a očakávaný výsledok | Účet, model, dostupnú kvótu a povolenia súborov, terminálu alebo siete |
+| Kritériá kontroly a prípadné schválené projektové pravidlá | Pripojené služby, tajné údaje, históriu konverzácie a nastavenia editora alebo terminálu |
+
+Zadania ukladajte ako Markdown, tabuľkové vstupy ako CSV a očakávaný výsledok napíšte tak, aby sa dal porovnať aj ručne. Používajte relatívne cesty od koreňa projektu. Pri prenose z App do CLI otvorte rovnakú pracovnú kópiu a overte aktuálny priečinok. V IDE porovnajte otvorený projekt a skontrolujte, či do zadania nepridávate iný označený text. Ak pokračujete v novej relácii, preneste len stručné zhrnutie potrebných rozhodnutí, nie celý čet. Rovnaký prompt nemusí vytvoriť rovnaké vety; čísla, stavy a dohodnutý rozsah zmeny však musia sedieť.
+
+### Praktické príklady
+
+1. **Zhrnutie objednávky bez zápisu:** Zadajte „Prečítaj iba `objednavka.txt`. Uveď položku, počet a termín. Ak termín v súbore chýba, napíš neuvedený. Súbory nemeň.“ Skontrolujte, že termín nevznikol odhadom a projekt zostal bez zmien
+2. **Jeden nový výstup:** Až po kontrole návrhu povoľte zápis výhradne do `vystup/zhrnutie.md`. Porovnajte stav projektu pred úlohou a po nej. Ak sa zmenil aj vstup alebo pribudol ďalší súbor, zmenu neschvaľujte, kým ju nepreveríte
+3. **Rovnaká kontrola v App, CLI aj IDE:** Pošlite rovnaké anonymizované zadanie a porovnajte položku, počet a stav termínu. Ak sa líšia, najprv skontrolujte poradie a verziu vstupov, vybraný priečinok a kontext pridaný editorom
+4. **Nečakaná požiadavka na prístup:** Ak pri analýze lokálneho súboru agent navrhne pripojiť e-mail alebo sprístupniť ďalší priečinok, prístup neudeľujte. Najprv dokončite úlohu nad pôvodným vstupom alebo požiadajte o vysvetlenie, prečo bez nového zdroja, ktorý nebol súčasťou zadania, nevie pokračovať
+
+1. [Povolenia Google Antigravity](https://antigravity.google/docs/permissions/)
+2. [Terminálový sandbox](https://antigravity.google/docs/permissions/#terminal-commands-and-the-sandbox)
+3. [Prvé spustenie a kontext projektu v App, CLI a IDE](https://antigravity.google/docs/getting-started/)
 
 ## 📚 Užitočné odkazy a zdroje
 
