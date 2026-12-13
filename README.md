@@ -6,7 +6,7 @@ Pripravil som tento lab pre každého, kto si chce Google Antigravity prvýkrát
 
 Google Antigravity je nástroj na prácu s AI agentom v projekte. Agent vie čítať dostupné podklady, navrhovať zmeny a podľa udelených oprávnení pracovať so súbormi alebo spúšťať nástroje. Tieto tri rozhrania sa líšia najmä tým, kde prácu zadávate a ako kontrolujete výsledok.
 
-| Rozhranie | Na čo slúži | Kedy ho zvoliť |
+| Rozhranie | Na čo slúži | Kedy ho zvoliť | 
 | --- | --- | --- |
 | **Antigravity App** | Samostatná aplikácia na zadávanie úloh agentovi a kontrolu výstupov projektu | Keď chcete pracovať v grafickom rozhraní a najprv si nechať pripraviť plán |
 | **Antigravity CLI** | Terminálový klient `agy` s interaktívnym režimom | Keď už máte otvorený terminál v konkrétnom projekte a nepotrebujete ďalšie okno |
@@ -18,6 +18,11 @@ Google Antigravity je nástroj na prácu s AI agentom v projekte. Agent vie čí
 2. **Spustite App.** Po inštalácii použite účet určený pre túto úlohu a otvorte len nový cvičný priečinok. Na prvé zadanie netreba pripojiť firemný repozitár
 3. **Spustite CLI.** Použite postup pre svoj shell z [oficiálneho návodu](https://antigravity.google/docs/getting-started/?tab=cli). V novom termináli overte verziu príkazom nižšie; potom v cvičnom priečinku spustite interaktívne `agy` a dokončite úvodné nastavenie
 4. **Spustite IDE.** Použite samostatný inštalátor Antigravity IDE. Po otvorení cvičného priečinka si vyskúšajte zobraziť súbory, otvoriť Markdown a skontrolovať navrhovanú zmenu
+
+```
+Môj prvý blok kódu (code snippet)
+```
+
 
 ```sh
 agy --version
