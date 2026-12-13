@@ -131,6 +131,8 @@ Najprv si vypýtajte len návrh a porovnajte ho s vlastným očakávaním. Napr�
 
 [Desať cvičení pre App, CLI a IDE](cvicenia/prve-spustenie.md) obsahuje cvičný Markdown, vzorové CSV, kopírovateľný prompt a očakávaný výsledok pri každej úlohe. Prvé cvičenia sa dajú urobiť bez spúšťania cudzieho kódu či pripájania pracovných služieb.
 
+[Prvý agent v Antigravity App a CLI (2. časť)](cvicenia/prvy-agent-app-a-cli.md): Spustite prvú plánovaciu reláciu v oboch rozhraniach, použite rovnaký prompt a porovnajte výsledky bez zmien v súbore.
+
 ## 💳 Účty, tarify a kvóty
 
 | Možnosť | Kedy ju zvážiť |
