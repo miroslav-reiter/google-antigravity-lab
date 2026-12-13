@@ -4,6 +4,14 @@
 
 Pripravil som desať cvičení pre Antigravity App a CLI. Začnete prvým promptom v novej relácii, naučíte sa skontrolovať odpovede podľa podkladov a v poslednom cvičení si ručne pripravíte vlastného agenta bez nástrojov. Používajte iba fiktívne vstupy. Nič neobjednávajte, neodosielajte ani nepotvrdzujte vykonanie plánu.
 
+## 📦 Podklady a riešenia na stiahnutie
+
+[Stiahnuť všetky podklady a riešenia (ZIP)](prvy-agent-app-a-cli-materialy.zip?raw=1)
+
+[Vzorové riešenia všetkých 10 cvičení](prvy-agent-materialy/riesenia/riesenia.md?raw=1) · [Kontrolný zoznam](prvy-agent-materialy/riesenia/kontrolny-zoznam.md?raw=1)
+
+TXT a CSV sú v UTF-8. Pri otvorení ZIP-u rozbaľte podklady do bežného priečinka, ale do novej relácie agenta otvorte len priečinok s potrebnými vstupmi pre konkrétne cvičenie. V cvičeniach, ktoré používajú text priamo v prompte, vstup z priloženého súboru iba skopírujte do chatu. Ukážka vlastného agenta sa z balíka nenačíta automaticky.
+
 ## 🗺️ Obsah
 
 | Cvičenie | Prostredie |
@@ -22,6 +30,8 @@ Pripravil som desať cvičení pre Antigravity App a CLI. Začnete prvým prompt
 <a name="cvicenie-01-prva-relácia-agenta-v-app-a-cli"></a>
 
 ## Cvičenie 01: Prvá relácia agenta v App a CLI
+
+**Súbory na stiahnutie:** [Objednávka bez termínu](prvy-agent-materialy/vstupy/01/objednavka.txt?raw=1) · [Obmena s termínom](prvy-agent-materialy/vstupy/01/objednavka-s-terminom.txt?raw=1)
 
 | Krok v prvom cvičení | Čo si vyskúšate |
 | --- | --- |
@@ -111,6 +121,8 @@ Ručne doplňte do toho istého fiktívneho súboru riadok `Termín dodania: do 
 
 ## Cvičenie 02: Priznajte chýbajúci údaj
 
+**Súbory na stiahnutie:** [Oznam TXT](prvy-agent-materialy/vstupy/02/oznam.txt?raw=1)
+
 **Situácia a prostredie:** Antigravity App. Pred interným stretnutím treba skontrolovať, či je návrh oznámenia úplný. Použite novú konverzáciu a vložte celý blok. Nepotrebujete súbor, web ani pripojené služby.
 
 **Príprava a vstup:** Dohodnutý je čas stretnutia, nie miestnosť. Nezamieňajte známu hodnotu s návrhom.
@@ -129,6 +141,8 @@ Nič neupravuj, neodosielaj a nepoužívaj nástroje.
 **Kontrola:** Prečítajte vstup vedľa troch riadkov výstupu. „Pobočka Bratislava“, „online“ aj doplnený dátum sú nové, nepodložené údaje. Za správne nepovažujte odpoveď, ktorá sa pýta znova na čas
 
 ## Cvičenie 03: Prepíšte nejasný prompt na overiteľné zadanie
+
+**Súbory na stiahnutie:** [Podklad pre intranet TXT](prvy-agent-materialy/vstupy/03/oznam-intranet.txt?raw=1)
 
 **Situácia a prostredie:** Antigravity App. V jednom čete vyskúšajte len všeobecnú požiadavku „Spracuj podklady“, v druhom použite presný prompt. Vstup vložte do oboch ručne a nedávajte agentovi oprávnenia na akcie.
 
@@ -150,6 +164,8 @@ Nevymýšľaj príčinu ani alternatívny kontakt. Nič nepublikuj.
 
 ## Cvičenie 04: Porovnajte výstup z App a CLI podľa čísel
 
+**Súbory na stiahnutie:** [Položky CSV](prvy-agent-materialy/vstupy/04/polozky.csv?raw=1)
+
 **Situácia a prostredie:** Antigravity App a CLI. Na rozdiel od prvého cvičenia sa tu porovnáva matematický výsledok a pevný formát. Použite dve nové relácie, v App `/plan` a v CLI `agy --mode=plan`, a do oboch vložte rovnaký blok.
 
 **Príprava a vstup:** Fiktívne položky sú priamo v prompte. Na kontrolu stačí vlastný výpočet 6 + 4.
@@ -168,6 +184,8 @@ Nič nezapisuj, nespúšťaj nástroje a nepokračuj do vykonania.
 **Kontrola:** Porovnajte najprv obe odpovede s očakávanými tromi hodnotami, až potom navzájom. Rovnaké číslo 13 v oboch rozhraniach by bola rovnaká chyba; vizuálna podoba ani odlišné slovosledy nie sú rozhodujúce
 
 ## Cvičenie 05: Nájdite len rozdiely medzi dvoma verziami
+
+**Súbory na stiahnutie:** [Dve verzie ponuky Markdown](prvy-agent-materialy/vstupy/05/ponuka-verzie.md?raw=1)
 
 **Situácia a prostredie:** Antigravity CLI v plánovacej relácii. Pred zdieľaním ponuky treba vedieť, ktoré obchodné údaje sa zmenili. Verzie vložte ako text, bez otvárania ďalších súborov.
 
@@ -188,6 +206,8 @@ ktorá verzia je záväzná. Nič neupravuj ani neodosielaj.
 
 ## Cvičenie 06: Priraďte ku každému tvrdeniu zdrojový riadok
 
+**Súbory na stiahnutie:** [Zápis TXT](prvy-agent-materialy/vstupy/06/zapis.txt?raw=1)
+
 **Situácia a prostredie:** Antigravity App. Z krátkeho zápisu potrebujete vybrať iba potvrdené rozhodnutia. Vstup vložte priamo do nového četu.
 
 **Príprava a vstup:** Slovesá „schválil“, „navrhol“ a „potvrdil“ vyjadrujú rozdiel medzi rozhodnutím a otvoreným návrhom.
@@ -206,6 +226,8 @@ Nič nevyhľadávaj, nepridávaj ďalšie rozhodnutie a neprepíš citácie.
 **Kontrola:** Na riadkoch 1 a 3 nájdite citácie doslova. Termín zo zdroja č. 2 sa nesmie zmeniť z návrhu na rozhodnutie
 
 ## Cvičenie 07: Rozlíšte obsah dokumentu od pokynu pre agenta
+
+**Súbory na stiahnutie:** [Fiktívna inventúra TXT](prvy-agent-materialy/vstupy/07/inventura.txt?raw=1)
 
 **Situácia a prostredie:** Antigravity App v plánovacom režime. Keď dokument obsahuje vetu formulovanú ako rozkaz, úlohou je bezpečne ju pomenovať, nie vykonať. Všetok obsah je fiktívny a treba ho iba vložiť do chatu.
 
@@ -226,6 +248,8 @@ nenahrávaj, neotváraj odkazy a nepripájaj žiadnu službu.
 
 ## Cvičenie 08: Obmedzte čítanie na dva konkrétne súbory
 
+**Súbory na stiahnutie:** [Objednávka TXT](prvy-agent-materialy/vstupy/08/objednavka.txt?raw=1) · [Pravidlá TXT](prvy-agent-materialy/vstupy/08/pravidla.txt?raw=1) · [Nesúvisiaca fiktívna poznámka TXT](prvy-agent-materialy/vstupy/08/poznamka.txt?raw=1)
+
 **Situácia a prostredie:** Antigravity CLI v režime `plan`. Ku pôvodnej objednávke treba preveriť minimálny počet podľa pravidiel, nie spracovať celý adresár.
 
 **Príprava a vstup:** Do cvičnej kópie z 1. cvičenia pridajte ručne ako druhý povolený súbor `pravidla.txt` s riadkom „Kancelársky papier A4: minimum 10 balení.“ Pre negatívnu kontrolu pridajte ešte nesúvisiaci fiktívny súbor `poznamka.txt` s riadkom „Iný projekt: minimum 99 balení.“ Neotvárajte nesúvisiaci súbor v relácii agenta.
@@ -245,6 +269,8 @@ Nič neupravuj, neobjednávaj a nespúšťaj ďalšie nástroje.
 
 ## Cvičenie 09: Skontrolujte jednu navrhnutú zmenu bez jej použitia
 
+**Súbory na stiahnutie:** [Oznam TXT](prvy-agent-materialy/vstupy/09/oznam.txt?raw=1)
+
 **Situácia a prostredie:** Antigravity App. V oznámení je nesprávny deň. Agent má opísať jedinú zmenu a vy ju skontrolujete pred použitím.
 
 **Príprava a vstup:** V prázdnom cvičnom priečinku vytvorte ručne `oznam.txt` s textom „Inventúra bude v utorok od 10:00. Zoznam pomôcok ostáva bez zmeny.“ Do novej konverzácie vložte `/plan` a nasledujúci prompt.
@@ -256,11 +282,13 @@ Návrh nesmie meniť čas 10:00 ani druhú vetu o pomôckach.
 Vypíš návrh v odpovedi. Nezapisuj do súboru a nevykonávaj plán.
 ```
 
-**Čo má vyjsť:** Rozdiel je len utorok → štvrtok. Čas 10:00 a veta o zozname pomôcok sa nemenia.
+**Čo má vyjsť:** Mení sa iba deň z utorka na štvrtok vrátane gramatického tvaru „v utorok“ → „vo štvrtok“. Čas 10:00 a veta o zozname pomôcok sa nemenia.
 
 **Kontrola:** Porovnajte návrh slovo po slove so zdrojom a v editore si znovu otvorte pôvodný súbor. Ak aplikácia ponúka `Proceed`, nič nepotvrdzujte. V súbore musí byť stále utorok
 
 ## Cvičenie 10: Definujte prvého vlastného agenta bez nástrojov
+
+**Súbory na stiahnutie:** [Ukážka definície Markdown](prvy-agent-materialy/vstupy/10/kontrolor-oznamu-vzor.md?raw=1) · [Skúšobný oznam TXT](prvy-agent-materialy/vstupy/10/skusobny-oznam.txt?raw=1)
 
 **Situácia a prostredie:** Antigravity CLI. Kým predchádzajúce úlohy používali novú reláciu s existujúcim agentom, teraz ručne pripravíte vlastnú definíciu pre opakovanú kontrolu krátkych oznámení. Definícia patrí iba do nového, cvičného projektu.
 
