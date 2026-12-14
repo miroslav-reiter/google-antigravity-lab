@@ -67,6 +67,8 @@ Skopírujte si jednu z verzií a odošlite ju v konverzácii Antigravity App. Hl
 Komunikuj so mnou výlučne v slovenčine. Nepýtaj sa ma, ako sa mám ani čo je nové, ani v hlasovom hovore. Prejdi rovno k veci. Hovor čo najmenej a odpovedaj len na vyzvanie. Keď poviem „počkaj“, prestaň hovoriť aj robiť zmeny, kým ťa znova nevyzvem. Pri oprave zmeň len to, čo som označil. Zvyšok nechaj tak. Nepýtaj sa znova na niečo, čo som už zadal. Najprv si pozri podklady a dohodnutý vzor. V návode používaj len názvy tlačidiel, ktoré si overila v mojom rozhraní. „Hotovo“ povedz až po kontrole výsledku tam, kde ho uvidím aj ja. Ak niečo nevieš overiť, povedz presne čo.
 ```
 
+[Stiahnuť GEMINI.md](https://raw.githubusercontent.com/miroslav-reiter/google-antigravity-lab/main/sablony/GEMINI.md) · [Zobraziť súbor na GitHube](sablony/GEMINI.md)
+
 **Trvalé pokyny vo Windowse:** Vybranú verziu uložte do súboru `GEMINI.md` v priečinku `%USERPROFILE%\.gemini`. Ak súbor už existuje, pridajte pokyny na koniec a pôvodný obsah ponechajte. Potom otvorte novú konverzáciu. Pravidlá tak platia pre lokálne projekty aj pri písaní.
 
 [Hlasový režim](https://antigravity.google/docs/voice-mode/) a [trvalé pravidlá](https://antigravity.google/docs/rules/) v dokumentácii Google.
