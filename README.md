@@ -2,9 +2,25 @@
 
 Pripravil som tento lab pre každého, kto si chce Google Antigravity prvýkrát nainštalovať, nastaviť ho a vyskúšať na malom projekte. Porovnávam Antigravity App, terminálový klient Antigravity CLI a samostatné Antigravity IDE. Do cvičení som pridal vlastné fiktívne podklady, kopírovateľné zadanie a spôsob, ako skontrolovať výsledok.
 
-## 📌 Čo je Google Antigravity
+## 📌 Čo je Google Antigravity, AI agent a Gemini?
 
-Google Antigravity je nástroj na prácu s AI agentom v projekte. Agent vie čítať dostupné podklady, navrhovať zmeny a podľa udelených oprávnení pracovať so súbormi alebo spúšťať nástroje. Tieto tri rozhrania sa líšia najmä tým, kde prácu zadávate a ako kontrolujete výsledok.
+### Čo je Google Antigravity?
+
+**Google Antigravity je vývojová platforma založená na AI agentoch.** Google ju označuje ako *agentic development platform*. Slúži na vývoj softvéru: zadáte cieľ a agent môže podľa dostupných oprávnení analyzovať projekt, naplánovať prácu, upraviť súbory a overiť výsledok. Antigravity nie je samotný AI model ani názov jedného agenta. [Oficiálne predstavenie Google Antigravity](https://antigravity.google/blog/introducing-google-antigravity/)
+
+### Čo je AI agent?
+
+**AI agent je softvérový systém, ktorý využíva umelú inteligenciu na dosahovanie cieľov a plnenie úloh v mene používateľa.** Podľa Google Cloud dokáže uvažovať, plánovať, využívať pamäť a s určitou mierou samostatnosti rozhodovať o ďalšom postupe. V Antigravity si agent môže prečítať súbor, spustiť povolený nástroj, vyhodnotiť jeho výstup a podľa výsledku zvoliť ďalší krok. Rozsah jeho práce určujú dostupné nástroje a povolenia. [Definícia Google Cloud](https://cloud.google.com/discover/what-are-ai-agents) · [Ako fungujú agenti v Antigravity](https://antigravity.google/docs/learn/how-agents-work/)
+
+### Čo je Gemini?
+
+**Gemini je rodina modelov umelej inteligencie od Googlu.** Model spracúva vstupy, ako sú text alebo kód, a vytvára výstup. V Antigravity môže byť model Gemini jednou zo súčastí agenta, ktorá mu pomáha porozumieť zadaniu a zvoliť ďalší krok. Nástroje, prístup k projektu a povolenia patria do pracovného prostredia agenta, nie k samotnému modelu. Google používa názov Gemini aj pre samostatnú aplikáciu s AI asistentom; tá nie je totožná s Antigravity. [Oficiálny prehľad modelov](https://aistudio.google.com/docs/models) · [Aplikácia Gemini](https://gemini.google.com/updates)
+
+**Príklad z tohto labu:** Pri zadaní „Naplánujte aplikáciu Moje úlohy, zatiaľ nevytvárajte súbory“ je Antigravity platforma, v ktorej zadanie spustíte. Agent rozloží prácu na kroky a navrhne testy. Gemini môže byť model, ktorý mu pomáha spracovať zadanie. V tejto fáze je požadovaným výstupom plán, nie hotová aplikácia.
+
+### Rozhrania Google Antigravity
+
+Tieto tri rozhrania sa líšia najmä tým, kde prácu zadávate a ako kontrolujete výsledok.
 
 | Rozhranie | Na čo slúži | Kedy ho zvoliť | 
 | --- | --- | --- |
