@@ -22,6 +22,8 @@ Tento dokument **Pravidlá a inštrukcie.md je návod**, nie konfiguračný súb
 3. Vložte len jednu verziu pokynov nižšie a uložte súbor. Pre tento typ súboru netreba hlavičku YAML.
 4. Otvorte novú konverzáciu. Bez opakovania pokynov položte kontrolnú otázku, napríklad: „Vysvetli mi na dvoch vetách, čo je Git.“ Overte, či odpoveď prišla stručne a po slovensky. Ak chcete skontrolovať globálny rozsah, zopakujte skúšku v inom projekte.
 
+![Súbor GEMINI.md uložený priamo v priečinku .gemini v Prieskumníkovi Windows](obrazky/gemini-md-windows.png)
+
 Na macOS a Linuxe je zodpovedajúca cesta `~/.gemini/GEMINI.md`. Google pre App a CLI dokumentuje aj samostatné súbory `AGENTS.md` a `GEMINI.md` pod `~/.gemini/config/`; na tento postup stačí cesta priamo v `.gemini`.
 
 ## 🎙️ Pokyny pre hlasového asistenta
