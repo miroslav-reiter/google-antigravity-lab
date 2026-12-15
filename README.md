@@ -12,6 +12,21 @@ Pripravil som tento lab pre každého, kto si chce Google Antigravity prvýkrát
 
 **AI agent je softvérový systém, ktorý využíva umelú inteligenciu na dosahovanie cieľov a plnenie úloh v mene používateľa.** Podľa Google Cloud dokáže uvažovať, plánovať, využívať pamäť a s určitou mierou samostatnosti rozhodovať o ďalšom postupe. V Antigravity si agent môže prečítať súbor, spustiť povolený nástroj, vyhodnotiť jeho výstup a podľa výsledku zvoliť ďalší krok. Rozsah jeho práce určujú dostupné nástroje a povolenia. [Definícia Google Cloud](https://cloud.google.com/discover/what-are-ai-agents) · [Ako fungujú agenti v Antigravity](https://antigravity.google/docs/learn/how-agents-work/)
 
+#### Základné vlastnosti AI agenta
+
+Podľa [Google Cloud](https://cloud.google.com/discover/what-are-ai-agents#key-features-of-an-ai-agent) sú jadrom práce agenta uvažovanie a konanie. Postupne sa k nim pridali aj ďalšie schopnosti:
+
+1. **Uvažovanie (*reasoning*):** Agent využíva logiku a dostupné informácie na vyvodzovanie záverov a riešenie problémov. Môže analyzovať údaje, hľadať v nich vzory a robiť rozhodnutia na základe dôkazov a kontextu.
+2. **Konanie (*acting*):** Agent vykonáva činnosti podľa rozhodnutia, plánu alebo externého podnetu, aby dosiahol cieľ. Pri robotovi môže ísť o fyzický úkon, pri softvérovom agentovi napríklad o odoslanie správy, aktualizáciu údajov alebo spustenie ďalšieho procesu. Koná v rámci dostupných oprávnení.
+3. **Pozorovanie (*observing*):** Agent získava informácie o svojom okolí alebo aktuálnej situácii, aby porozumel kontextu a mohol sa rozhodnúť. Môže na to používať napríklad spracovanie obrazu, prirodzeného jazyka alebo údajov zo snímačov.
+4. **Plánovanie (*planning*):** Agent rozdelí cieľ na potrebné kroky, porovná možnosti a vyberie postup, ktorý vedie k požadovanému výsledku. Pri plánovaní môže zohľadniť aj to, čo sa pravdepodobne stane ďalej a aké prekážky môžu vzniknúť.
+5. **Spolupráca (*collaborating*):** Agent dokáže koordinovať prácu s ľuďmi alebo ďalšími agentmi, aby dosiahli spoločný cieľ. Vyžaduje to komunikáciu, zladenie krokov a zohľadnenie potrieb a pohľadov ostatných.
+6. **Priebežné zdokonaľovanie (*self-refining*):** Pokročilý agent môže využiť skúsenosť alebo spätnú väzbu, prispôsobiť správanie a časom zlepšiť výkon. Podľa návrhu systému môže využívať strojové učenie, optimalizačné algoritmy alebo iné mechanizmy samostatných úprav. Nie každý agent túto schopnosť má. Úprava postupu počas jednej úlohy sama osebe neznamená, že sa model pretrénoval.
+
+#### Čo je rámec ReAct?
+
+**ReAct (*Reasoning and Acting*) je prístup, ktorý prepája uvažovanie a konanie jazykového modelu.** Model zvolí ďalší krok, vykoná akciu cez dostupný nástroj, pozoruje jej výsledok a podľa neho upraví ďalší postup. Tento cyklus môže opakovať, kým nedosiahne cieľ alebo nenarazí na obmedzenie. Príklad: pri kontrole zoznamu úloh agent spustí povolený test, z výsledku zistí, že filter zobrazuje aj nedokončené úlohy, a podľa toho rozhodne, čo skontroluje ďalej. ReAct nie je knižnica React na tvorbu používateľských rozhraní. [Pôvodná štúdia: ReAct](https://arxiv.org/abs/2210.03629)
+
 ### Čo je Gemini?
 
 **Gemini je rodina modelov umelej inteligencie od Googlu.** Model spracúva vstupy, ako sú text alebo kód, a vytvára výstup. V Antigravity môže byť model Gemini jednou zo súčastí agenta, ktorá mu pomáha porozumieť zadaniu a zvoliť ďalší krok. Nástroje, prístup k projektu a povolenia patria do pracovného prostredia agenta, nie k samotnému modelu. Google používa názov Gemini aj pre samostatnú aplikáciu s AI asistentom; tá nie je totožná s Antigravity. [Oficiálny prehľad modelov](https://aistudio.google.com/docs/models) · [Aplikácia Gemini](https://gemini.google.com/updates)
