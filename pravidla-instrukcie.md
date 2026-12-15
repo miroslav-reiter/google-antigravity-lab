@@ -15,7 +15,7 @@ Pravidlá sú trvalé pokyny, ktoré Antigravity vyhľadá v súboroch a pridá 
 
 Tento dokument **Pravidlá a inštrukcie.md je návod**, nie konfiguračný súbor. Ak chcete trvalé pokyny, skopírujte jednu verziu do súboru s rozpoznávaným názvom.
 
-## Ako nastaviť globálne pravidlá vo Windowse
+## ⚙️ Ako nastaviť globálne pravidlá vo Windowse
 
 1. V Prieskumníkovi zadajte do adresného riadka `%USERPROFILE%\.gemini`.
 2. Otvorte alebo vytvorte súbor `GEMINI.md`. Ak už existuje, zachovajte pôvodný obsah a nové pravidlá pridajte na koniec. Skontrolujte, že názov nekončí na `.md.txt`.
@@ -24,7 +24,7 @@ Tento dokument **Pravidlá a inštrukcie.md je návod**, nie konfiguračný súb
 
 Na macOS a Linuxe je zodpovedajúca cesta `~/.gemini/GEMINI.md`. Google pre App a CLI dokumentuje aj samostatné súbory `AGENTS.md` a `GEMINI.md` pod `~/.gemini/config/`; na tento postup stačí cesta priamo v `.gemini`.
 
-## Pokyny pre hlasového asistenta
+## 🎙️ Pokyny pre hlasového asistenta
 
 Ak ich chcete použiť len raz, skopírujte si jednu verziu a odošlite ju v konverzácii Antigravity App. Hlasový režim zapnite v tej istej konverzácii. Ak ich chcete používať naprieč projektmi, vložte jednu verziu do globálneho `GEMINI.md` podľa postupu vyššie.
 
@@ -49,7 +49,7 @@ Komunikuj so mnou výlučne v slovenčine. Nepýtaj sa ma, ako sa mám ani čo j
 
 [Stiahnuť GEMINI.md](https://raw.githubusercontent.com/miroslav-reiter/google-antigravity-lab/main/sablony/GEMINI.md) · [Zobraziť súbor na GitHube](sablony/GEMINI.md)
 
-## Príklady podľa dokumentácie Googlu
+## 🧩 Príklady podľa dokumentácie Googlu
 
 Google uvádza ako príklad pravidla požiadavku používať knižnicu `zod` pri validácii. To je trvalá zásada. Návod, ako postupne vykonať databázovú migráciu, už patrí skôr do skillu. Nasledujúce príklady sú spracované po slovensky podľa dokumentácie.
 
