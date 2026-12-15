@@ -102,6 +102,8 @@ Komunikuj so mnou výlučne v slovenčine. Nepýtaj sa ma, ako sa mám ani čo j
 
 **Trvalé pokyny vo Windowse:** Vybranú verziu uložte do súboru `GEMINI.md` v priečinku `%USERPROFILE%\.gemini`. Ak súbor už existuje, pridajte pokyny na koniec a pôvodný obsah ponechajte. Potom otvorte novú konverzáciu. Pravidlá tak platia pre lokálne projekty aj pri písaní.
 
+![Súbor GEMINI.md uložený priamo v priečinku .gemini vo Windowse](obrazky/gemini-md-windows.png)
+
 [Hlasový režim](https://antigravity.google/docs/voice-mode/) a [trvalé pravidlá](https://antigravity.google/docs/rules/) v dokumentácii Google.
 
 ### Vzorový dopyt: Moje úlohy (To-Do List)
@@ -223,6 +225,12 @@ Najprv si vypýtajte len návrh a porovnajte ho s vlastným očakávaním. Napr�
 | **Google AI Pro** | Pri pravidelnej práci, ak narážate na základné limity |
 | **Google AI Ultra** | Pri intenzívnej práci, ak viete pomenovať limit alebo funkciu, ktorú potrebujete |
 | **Firemný účet a Google Cloud** | Keď prístup, licencie alebo fakturáciu musí nastaviť správca; osobný plán Pro alebo Ultra nie je sám osebe riešením pre Workspace |
+
+![Profil Google s označením Pro](obrazky/google-ai-pro-profil.png)
+
+![Ponuka taríf Google AI Pro s kapacitou 5 TB a 10 TB zobrazená na konkrétnom účte](obrazky/google-ai-pro-tarify.png)
+
+*Ceny a kapacity na snímke sú príkladom ponuky zobrazenej na konkrétnom účte. Vaša ponuka sa môže líšiť.*
 
 Kapacita úložiska Google One nie je kvóta agenta. Modely, limity, dokupované kredity aj ponuky sa menia, preto porovnajte [plány pre Antigravity](https://antigravity.google/docs/plans/) s cenou v [ponuke Google One](https://one.google.com/about/google-ai-plans/?hl=sk) pre svoj účet. Pred dokúpením kreditov si overte, čo presne sa účtuje.
 
