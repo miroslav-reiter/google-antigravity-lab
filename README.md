@@ -73,6 +73,28 @@ Komunikuj so mnou výlučne v slovenčine. Nepýtaj sa ma, ako sa mám ani čo j
 
 [Hlasový režim](https://antigravity.google/docs/voice-mode/) a [trvalé pravidlá](https://antigravity.google/docs/rules/) v dokumentácii Google.
 
+### Vzorový dopyt: Moje úlohy (To-Do List)
+
+```text
+Naplánuj vytvorenie jednoduchej webovej aplikácie
+s názvom Moje úlohy (To-Do List).
+
+Požiadavky:
+- HTML, CSS a JavaScript
+- Pridávanie a odstraňovanie úloh
+- Označenie dokončených úloh
+- Filtrovanie úloh
+- Ukladanie údajov do localStorage
+- Moderný responzívny dizajn
+- Používateľské rozhranie v slovenčine
+
+Navrhni štruktúru projektu, potrebné súbory,
+postup implementácie a spôsob testovania.
+
+Zatiaľ nevytváraj žiadne súbory.
+Odpovedaj v slovenčine.
+```
+
 ### Antigravity CLI
 
 ![Antigravity CLI: odpoveď agenta hore, vstup dole a stavový riadok s údajom o kvóte](https://antigravity.google/assets/image/docs/cli/usage-indicators-statusline.png)
@@ -228,3 +250,13 @@ Zadania ukladajte ako Markdown, tabuľkové vstupy ako CSV a očakávaný výsle
 7. [Oficiálny prehľad cien a plánov Antigravity](https://antigravity.google/pricing/)
 8. [Podrobnosti o kvótach a účtoch](https://antigravity.google/docs/plans/)
 9. [Plány umelej inteligencie Google One](https://one.google.com/about/google-ai-plans/?hl=sk)
+10. [Režim plánovania a kontrola plánu](https://antigravity.google/docs/plan/)
+11. [Režimy Antigravity CLI](https://antigravity.google/docs/cli/modes/)
+12. [Povolenia Google Antigravity](https://antigravity.google/docs/permissions/)
+13. [Odkazovanie na súbory a kontext pomocou @](https://antigravity.google/docs/at-mentions/)
+14. [Overovanie výsledkov a ochranné opatrenia](https://antigravity.google/docs/learn/verification-and-guardrails/)
+15. [Vlastní pomocní agenti (subagents)](https://antigravity.google/docs/subagents/)
+16. [Príkazy pre agentov v Antigravity CLI](https://antigravity.google/docs/cli/commands/agents/)
+17. [Globálne pravidlá Antigravity](https://antigravity.google/docs/rules/#global-rules)
+18. [Rozsah načítavania prispôsobení](https://antigravity.google/docs/customization-discovery/#discovery-scopes)
+19. [Ako fungujú agenti](https://antigravity.google/docs/learn/how-agents-work/)
