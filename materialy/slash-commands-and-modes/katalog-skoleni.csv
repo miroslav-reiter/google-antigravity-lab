@@ -1,0 +1,9 @@
+course_id,title,category,level,delivery,duration_hours,price_eur,status
+K-001,Excel pre firemnu prax,Office,Zaciatocnik,online,12,149.00,active
+K-002,Power BI reporting,Data,Mierne pokrocily,online,16,219.00,active
+K-003,Zaklady Pythonu,Programovanie,Zaciatocnik,online,24,239.00,active
+K-004,SQL pre analytikov,Data,Mierne pokrocily,online,18,229.00,active
+K-005,Zaklady kybernetickej bezpecnosti,IT,Zaciatocnik,online,16,199.00,active
+K-006,Projektove riadenie,Manazment,Zaciatocnik,online,20,209.00,active
+K-007,Excel automatizacia,Office,Pokrocily,online,20,259.00,planned
+K-008,Datova vizualizacia,Data,Zaciatocnik,online,10,139.00,archived

@@ -1,0 +1,7 @@
+sku,name,category,stock,reserved,reorder_level,warehouse
+SKU-101,USB-C adapter,Prislusenstvo,48,8,20,BA
+SKU-102,Webkamera,Prislusenstvo,15,12,10,BA
+SKU-103,Notebook stand,Vybavenie,27,6,12,ZA
+SKU-104,Monitor 24 palcov,Vybavenie,6,2,8,ZA
+SKU-105,HDMI kabel,Prislusenstvo,80,40,25,BA
+SKU-106,Ergonomicka mys,Vybavenie,20,3,10,ZA

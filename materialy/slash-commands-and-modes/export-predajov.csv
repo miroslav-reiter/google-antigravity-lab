@@ -1,0 +1,13 @@
+order_id,date,region,category,quantity,net_revenue_eur,status
+P-001,2026-10-04,Zapad,Skolenia,2,398.00,completed
+P-002,2026-10-11,Stred,Knihy,5,85.50,completed
+P-003,2026-10-22,Vychod,Skolenia,1,199.00,completed
+P-004,2026-11-02,Zapad,Konzultacie,3,240.00,completed
+P-005,2026-11-09,Stred,Skolenia,2,398.00,completed
+P-006,2026-11-12,Vychod,Knihy,4,68.40,completed
+P-007,2026-11-27,,Skolenia,1,199.00,completed
+P-008,2026-12-03,Zapad,Skolenia,4,796.00,completed
+P-009,2026-12-08,Stred,Konzultacie,2,160.00,completed
+P-010,2026-12-12,Vychod,Knihy,3,,completed
+P-011,2026-12-19,Zapad,Knihy,6,102.60,completed
+P-012,2026-12-21,Stred,Skolenia,1,199.00,cancelled

@@ -1,0 +1,8 @@
+request_id,received_at,channel,topic,priority,status,assigned_role,estimated_value_eur
+D-001,2026-11-03,email,Sprava online kurzu,normal,new,Podpora,0.00
+D-002,2026-11-04,web,Firemne skolenie,high,in_progress,Obchod,2400.00
+D-003,2026-11-05,chat,Technicka otazka,normal,resolved,Podpora,0.00
+D-004,2026-11-07,web,Integracia reportingu,high,new,Technicky tim,1200.00
+D-005,2026-11-11,email,Licencna ponuka,normal,waiting,Obchod,850.00
+D-006,2026-11-14,chat,Pristup k materialom,low,resolved,Podpora,0.00
+D-007,2026-11-16,web,Analyticke konzultacie,high,in_progress,Obchod,1500.00

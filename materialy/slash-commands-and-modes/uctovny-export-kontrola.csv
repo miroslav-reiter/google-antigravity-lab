@@ -1,0 +1,13 @@
+document_id,booking_date,account_code,cost_center,document_type,amount_eur,currency
+U-001,2026-11-02,518,Marketing,invoice,450.00,EUR
+U-002,2026-11-04,501,Administrativa,invoice,129.90,EUR
+U-003,2026-11-06,602,Skolenia,revenue,790.00,EUR
+U-004,2026-11-08,518,IT,invoice,310.50,EUR
+U-004,2026-11-08,518,IT,invoice,310.50,EUR
+U-005,2026-11-31,501,IT,invoice,129.00,EUR
+U-006,2026-11-12,518,,invoice,87.00,EUR
+U-007,2026-11-14,602,Skolenia,revenue,,EUR
+U-008,2026-11-17,518,Marketing,invoice,abc,EUR
+U-009,2026-11-19,602,Skolenia,credit_note,-95.00,EUR
+U-010,2026-11-21,518,IT,invoice,10.00,USD
+U-011,2026-11-26,501,Administrativa,invoice,44.20,EUR
