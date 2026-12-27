@@ -190,6 +190,8 @@ Odpovedaj v slovenčine.
 1. [Oficiálny prehľad skratiek pre App, CLI a IDE](https://antigravity.google/docs/getting-started/#shortcuts-and-commands)
 2. [Skratky pre Overview a Side panel](https://antigravity.google/docs/side-panel/#keyboard-shortcuts)
 
+**[Slash Commands a režimy agentov](Slash_Commands_and_Modes.md):** Podrobný prehľad ôsmich príkazov, praktické dopyty, kombinované pracovné postupy, klávesové skratky a bezpečnosť.
+
 ## 🔀 Pracovný postup
 
 ```text
